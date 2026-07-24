@@ -1,0 +1,25 @@
+# Segredos e configs locais
+.env
+config.py
+
+# Vector store gerado localmente (não deve ir pro repo)
+data/vectorstore/
+*.faiss
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
